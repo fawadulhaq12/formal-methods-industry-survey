@@ -49,11 +49,10 @@ The observations from both company visits were compared and documented in the fi
 
 ## Project Presentation
 
-You can view the complete project presentation here:
+The complete academic presentation is available below:
 
-[View Presentation (PDF)](presentation/Formal-Methods-Industry-Survey.pdf)
-
-[Download PowerPoint (PPTX)](presentation/Formal-Methods-Industry-Survey.pptx))
+- [View / Download PDF Presentation](https://github.com/fawadulhaq12/formal-methods-industry-survey/raw/refs/heads/main/presentation/Formal-Methods-Industry-Survey.pdf)
+- [Download PowerPoint Presentation](https://github.com/fawadulhaq12/formal-methods-industry-survey/raw/refs/heads/main/presentation/Formal-Methods-Industry-Survey.pptx)
 
 ## Technologies and Skills
 
