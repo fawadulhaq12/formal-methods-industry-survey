@@ -47,10 +47,13 @@ The observations from both company visits were compared and documented in the fi
 
 ## Project Presentation
 
-The complete project presentation is available below:
+## Project Presentation
 
-- [View Presentation (PDF)](presentation/Formal-Methods-Industry-Survey.pdf)
-- [PowerPoint Presentation](presentation/Formal-Methods-Industry-Survey.pptx)
+You can view the complete project presentation here:
+
+[View Presentation (PDF)](presentation/Formal-Methods-Industry-Survey.pdf)
+
+[Download PowerPoint (PPTX)](presentation/Formal-Methods-Industry-Survey.pptx))
 
 ## Technologies and Skills
 
